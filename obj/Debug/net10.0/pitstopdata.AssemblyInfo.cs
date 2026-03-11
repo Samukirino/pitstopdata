@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("pitstopdata")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ba987f76ab345f394f8c3b8658d33035c0b14508")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7cc0fbf856231b6bd95651f901fa50bdb3d6b2cf")]
 [assembly: System.Reflection.AssemblyProductAttribute("pitstopdata")]
 [assembly: System.Reflection.AssemblyTitleAttribute("pitstopdata")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
