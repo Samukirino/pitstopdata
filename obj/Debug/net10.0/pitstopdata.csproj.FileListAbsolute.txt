@@ -1,0 +1,15 @@
+C:\Users\samue\OneDrive\Área de Trabalho\ads\AED\pitstopdata\bin\Debug\net10.0\pitstopdata.exe
+C:\Users\samue\OneDrive\Área de Trabalho\ads\AED\pitstopdata\bin\Debug\net10.0\pitstopdata.deps.json
+C:\Users\samue\OneDrive\Área de Trabalho\ads\AED\pitstopdata\bin\Debug\net10.0\pitstopdata.runtimeconfig.json
+C:\Users\samue\OneDrive\Área de Trabalho\ads\AED\pitstopdata\bin\Debug\net10.0\pitstopdata.dll
+C:\Users\samue\OneDrive\Área de Trabalho\ads\AED\pitstopdata\bin\Debug\net10.0\pitstopdata.pdb
+C:\Users\samue\OneDrive\Área de Trabalho\ads\AED\pitstopdata\obj\Debug\net10.0\pitstopdata.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\samue\OneDrive\Área de Trabalho\ads\AED\pitstopdata\obj\Debug\net10.0\pitstopdata.AssemblyInfoInputs.cache
+C:\Users\samue\OneDrive\Área de Trabalho\ads\AED\pitstopdata\obj\Debug\net10.0\pitstopdata.AssemblyInfo.cs
+C:\Users\samue\OneDrive\Área de Trabalho\ads\AED\pitstopdata\obj\Debug\net10.0\pitstopdata.csproj.CoreCompileInputs.cache
+C:\Users\samue\OneDrive\Área de Trabalho\ads\AED\pitstopdata\obj\Debug\net10.0\pitstopdata.sourcelink.json
+C:\Users\samue\OneDrive\Área de Trabalho\ads\AED\pitstopdata\obj\Debug\net10.0\pitstopdata.dll
+C:\Users\samue\OneDrive\Área de Trabalho\ads\AED\pitstopdata\obj\Debug\net10.0\refint\pitstopdata.dll
+C:\Users\samue\OneDrive\Área de Trabalho\ads\AED\pitstopdata\obj\Debug\net10.0\pitstopdata.pdb
+C:\Users\samue\OneDrive\Área de Trabalho\ads\AED\pitstopdata\obj\Debug\net10.0\pitstopdata.genruntimeconfig.cache
+C:\Users\samue\OneDrive\Área de Trabalho\ads\AED\pitstopdata\obj\Debug\net10.0\ref\pitstopdata.dll
